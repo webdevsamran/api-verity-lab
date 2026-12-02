@@ -6,13 +6,13 @@ description: >-
 # Competitive Analysis — API Verity Lab
 
 <!-- generated:provenance -->
-Generated: 2026-09-09 · Evidence: live GitHub API metadata (see `data/competitor-meta.json`) + documented product models. Full machine-readable matrix: `data/competitive-capabilities.json`.
+Generated: 2026-12-02 · Evidence: live GitHub API metadata (see `data/competitor-meta.json`) + documented product models. Full machine-readable matrix: `data/competitive-capabilities.json`.
 <!-- /generated:provenance -->
 
 ## Method
 
 <!-- generated:method -->
-- Repo license, stars, last push, archived status and latest release fetched **live on 2026-09-09** via the authenticated GitHub API for every competitor.
+- Repo license, stars, last push, archived status and latest release fetched **live on 2026-12-02** via the authenticated GitHub API for every competitor.
 <!-- /generated:method -->
 - Qualitative capability claims are labeled VERIFIED (fetched metadata / official docs quotes) or KNOWLEDGE-BASED (documented product understanding).
 - No competitor is claimed to *lack* a feature without verification; unverified areas are `unknown`.
@@ -27,24 +27,24 @@ Generated: 2026-09-09 · Evidence: live GitHub API metadata (see `data/competito
   quarter rolled over punishes the wrong person and gets the check deleted.
 
 <!-- generated:landscape -->
-## Landscape snapshot (verified 2026-09-09)
+## Landscape snapshot (verified 2026-12-02)
 
 | Tool | License | Stars | Last push | Latest release | Status |
 |---|---|---|---|---|---|
-| oasdiff | Apache-2.0 | 1,356 | 2026-09-08 | v1.31.0 (2026-09-05) | active |
-| Schemathesis | MIT | 3,590 | 2026-09-09 | v4.26.1 (2026-09-08) | active |
-| Spectral | Apache-2.0 | 3,205 | 2026-09-06 | v6.16.3 (2026-08-03) | active |
-| Pact (pact-js) | NOASSERTION | 1,813 | 2026-09-07 | v17.1.4 (2026-09-07) | active |
-| Optic | MIT | 1,534 | 2026-01-08 | v1.0.9 (2025-08-10) | **archived** |
-| Dredd | MIT | 4,222 | 2024-05-11 | dredd@14.1.0 (2021-11-16) | **archived** |
-| Prism | Apache-2.0 | 5,028 | 2026-09-03 | v5.16.0 (2026-07-17) | active |
-| WireMock | Apache-2.0 | 7,363 | 2026-09-08 | 3.13.2 (2025-11-14) | active |
-| Hoverfly | Apache-2.0 | 2,512 | 2026-09-07 | v1.12.13 (2026-08-28) | active |
-| Karate | MIT | 8,950 | 2026-09-05 | v2.1.2 (2026-08-14) | active |
-| k6 | AGPL-3.0 | 31,424 | 2026-09-09 | v2.2.0 (2026-08-10) | active |
-| Newman | Apache-2.0 | 7,251 | 2026-08-05 | — | active |
-| GraphQL Inspector | MIT | 1,767 | 2026-08-20 | release-1787234790800 (2026-08-20) | active |
-| Buf | Apache-2.0 | 11,424 | 2026-09-09 | v1.72.0 (2026-07-17) | active |
+| oasdiff | Apache-2.0 | 1,487 | 2026-12-01 | v1.41.0 (2026-11-25) | active |
+| Schemathesis | MIT | 3,847 | 2026-12-02 | v4.34.4 (2026-11-27) | active |
+| Spectral | Apache-2.0 | 3,266 | 2026-12-01 | v6.17.1 (2026-11-06) | active |
+| Pact (pact-js) | NOASSERTION | 1,829 | 2026-12-01 | v17.1.4 (2026-09-07) | active |
+| Optic | MIT | 1,530 | 2026-01-08 | v1.0.9 (2025-08-10) | **archived** |
+| Dredd | MIT | 4,207 | 2024-05-11 | dredd@14.1.0 (2021-11-16) | **archived** |
+| Prism | Apache-2.0 | 5,082 | 2026-11-23 | v5.16.0 (2026-07-17) | active |
+| WireMock | Apache-2.0 | 7,445 | 2026-12-01 | 3.13.2 (2025-11-14) | active |
+| Hoverfly | Apache-2.0 | 2,533 | 2026-12-01 | v1.12.18 (2026-11-18) | active |
+| Karate | MIT | 9,020 | 2026-11-28 | v2.1.4 (2026-10-22) | active |
+| k6 | AGPL-3.0 | 32,456 | 2026-12-01 | v2.4.0 (2026-11-12) | active |
+| Newman | Apache-2.0 | 7,278 | 2026-10-09 | — | active |
+| GraphQL Inspector | MIT | 1,777 | 2026-11-27 | release-1795520335445 (2026-11-24) | active |
+| Buf | Apache-2.0 | 11,550 | 2026-12-01 | v1.75.0 (2026-10-22) | active |
 <!-- /generated:landscape -->
 
 ## What each one owns
