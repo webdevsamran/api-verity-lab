@@ -11,9 +11,9 @@
 # tool that edited them from CI would be a tool with more access than it needs.
 
 description: >-
-  API contract governance in one tool: breaking-change rules, runtime drift
-  detection, schema-driven fuzzing, traffic replay and performance budgets for
-  OpenAPI, Swagger 2.0, AsyncAPI, GraphQL, gRPC, MCP tool manifests and WSDL.
+  Will this API change break the people who use it? Finds breaking changes and
+  differences between an API and its description, for OpenAPI, Swagger 2.0,
+  AsyncAPI, GraphQL, gRPC, MCP tool manifests and WSDL.
 
 homepage: https://webdevsamran.github.io/api-verity-lab/
 
