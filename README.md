@@ -2,16 +2,22 @@
 
 <!-- badges -->
 [![CI](https://github.com/webdevsamran/api-verity-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/webdevsamran/api-verity-lab/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/webdevsamran/api-verity-lab/actions/workflows/codeql.yml/badge.svg)](https://github.com/webdevsamran/api-verity-lab/actions/workflows/codeql.yml)
 [![Release](https://img.shields.io/github/v/release/webdevsamran/api-verity-lab?sort=semver)](https://github.com/webdevsamran/api-verity-lab/releases)
 [![License](https://img.shields.io/github/license/webdevsamran/api-verity-lab)](https://github.com/webdevsamran/api-verity-lab/blob/main/LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)](pyproject.toml)
 [![Coverage floor](https://img.shields.io/badge/coverage%20floor-72%25-informational)](pyproject.toml)
 <!-- /badges -->
 
-**API contract governance in one tool: breaking-change rules, runtime drift
-detection, schema-driven fuzzing, traffic replay and performance budgets — for
-OpenAPI, Swagger 2.0, AsyncAPI, GraphQL, gRPC, MCP tool manifests and WSDL.**
+**Will this API change break the people who use it?**
+
+Compare two versions of an API description and get each breaking change with its
+reason. It also finds where the running API differs from its description. Works with
+OpenAPI, Swagger 2.0, AsyncAPI, GraphQL, gRPC, MCP tool manifests and WSDL.
+
+```bash
+pip install git+https://github.com/webdevsamran/api-verity-lab
+apiverity breaking old.yaml new.yaml
+```
 
 ![apiverity, running](docs/demo.svg)
 
@@ -20,14 +26,10 @@ and re-checked in CI — so it cannot go on showing output the code stopped
 producing. The same session as an asciinema recording:
 [`docs/demo.cast`](docs/demo.cast).</sub>
 
-One modular, local-first platform that connects spec diffing, fuzzing,
-drift detection, mocking and performance gates through **one data model,
-one CLI, one result format, one plugin system and one frontend**.
-
-> Original creator / founder / lead maintainer: **[@webdevsamran](https://github.com/webdevsamran)**
->
-> ⚠️ Example/demo runs in this repository are clearly labeled synthetic data.
-> The tool only ever sends traffic to base URLs you explicitly provide.
+The same tool also does schema-driven fuzzing, traffic replay, mocking and performance
+budgets, with one data model, one command and one result format. It runs on your own
+computer and only sends traffic to addresses you give it. The demo runs in this
+repository are labelled as synthetic data.
 
 ---
 
@@ -583,6 +585,8 @@ PyYAML, Flask, React, Pyodide and the rest; and the projects this learned from
 most of all, ESLint, which won on explanations.
 
 ## License & citation
+
+Created, founded and maintained by **[@webdevsamran](https://github.com/webdevsamran)**.
 
 Apache-2.0 — see [LICENSE](LICENSE). Cite via [CITATION.cff](CITATION.cff).
 Prior art that inspired the design is credited in ARCHITECTURE.md; no code
